@@ -1,14 +1,42 @@
 <a href="https://ruyhan.com">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="846" alt="Ruyhan, senior full-stack web developer. WordPress, WooCommerce, Laravel, Vue and React for businesses in the USA, Australia, Canada and Norway. 7+ years building, 200+ projects shipped.">
+    <img src="assets/hero.svg" width="846" alt="Ruyhan builds business websites, online stores, custom web apps and white-label sites for agencies. Senior full-stack developer for businesses in the USA, Australia, Canada and Norway. 7+ years building, 200+ projects shipped.">
   </picture>
 </a>
 
 <a href="https://ruyhan.com/contact"><img src="assets/btn-quote.svg" height="46" alt="Get a quote"></a>
 <a href="https://ruyhan.com/work"><img src="assets/btn-work.svg" height="46" alt="See all 17 case studies"></a>
 
-Most of my repositories are client work, so they stay private. The finished sites are public, and here is what they look like.
+## Recent work
+
+Client code stays private, so my repositories do too. The finished sites are live. Tap one to read how it was built.
+
+<p>
+<a href="https://ruyhan.com/work/tint-wizard"><img src="assets/work-tint.svg" width="415" alt="Tint Wizard: suburb pages and instant quote forms for a Sydney window tinting business. Laravel, Vue 3, built with 360 Digital."></a>
+<a href="https://ruyhan.com/work/kizora"><img src="assets/work-kizora.svg" width="415" alt="Kizora: a custom online store with its own admin dashboard and cash on delivery checkout. Laravel, Vue 3."></a>
+<a href="https://ruyhan.com/work/mould-pro"><img src="assets/work-mould.svg" width="415" alt="Mould Pro: location pages and online booking for a mould remediation company in Australia. Laravel, Vue 3, built with 360 Digital."></a>
+<a href="https://ruyhan.com/work/reservoir-smash-repairs"><img src="assets/work-reservoir.svg" width="415" alt="Reservoir Smash Repairs: repair-assessment funnels and a page for every service, for a Western Sydney shop. Laravel, Vue 3, built with 360 Digital."></a>
+<a href="https://ruyhan.com/work/webkooker"><img src="assets/work-webkooker.svg" width="415" alt="Webkooker: a free AI site-audit tool and live project showcase for an Australian web studio. Laravel, React, built with Marketorr."></a>
+<a href="https://ruyhan.com/work/rrm-steel"><img src="assets/work-rrm.svg" width="415" alt="RRM Steel: a corporate brand site for a Bangladeshi steel manufacturer operating since 1997. Built with Marketorr."></a>
+</p>
+
+## What it costs
+
+<p>
+<a href="https://ruyhan.com/contact"><img src="assets/price-site.svg" width="276" alt="Business website from US$1,200"></a>
+<a href="https://ruyhan.com/contact"><img src="assets/price-store.svg" width="276" alt="Online store from US$2,000"></a>
+<a href="https://ruyhan.com/contact"><img src="assets/price-app.svg" width="276" alt="Custom web app from US$3,500"></a>
+</p>
+
+You get one fixed quote based on your requirements, in your own currency, before any work starts. Quotes arrive within 24 hours on weekdays.
+
+## How it works
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/steps-mobile.svg">
+  <img src="assets/steps.svg" width="846" alt="1. Scoping call: we talk through goals, content and deadline. 2. Fixed quote: written scope and one price in your currency. 3. Build: regular updates and a private preview link. 4. Launch: speed and SEO checks, then we go live.">
+</picture>
 
 ## The work in numbers
 
@@ -18,23 +46,6 @@ Most of my repositories are client work, so they stay private. The finished site
 <a href="https://ruyhan.com/work"><img src="assets/chart-stack.svg" width="415" alt="17 case studies by main stack: Laravel and Vue 12, WordPress 3, Laravel and React 1, not listed 1"></a>
 <a href="https://www.linkedin.com/in/ruyhan/"><img src="assets/chart-career.svg" width="415" alt="Career by year: Freelance 2019 to 2020, LCBS Dhaka 2020 to 2021, 360 Digital part time 2021 to 2026, SWISH.GLOBAL 2023 to 2025, Marketorr team lead 2025 to now"></a>
 </p>
-
-## Selected projects
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://ruyhan.com/work/reservoir-smash-repairs"><img src="https://ruyhan.com/images/portfolio/reservoir-desktop.webp" alt="Reservoir Smash Repairs homepage"></a><br><b><a href="https://ruyhan.com/work/reservoir-smash-repairs">Reservoir Smash Repairs</a></b><br>Repair-assessment funnels and a page for every service, for a Western Sydney smash repair shop.<br><sub>Laravel, Vue 3 · built with 360 Digital</sub></td>
-<td width="50%" valign="top"><a href="https://ruyhan.com/work/tint-wizard"><img src="https://ruyhan.com/storage/media/V4fmVnQw8hqbrmQFB69L8zCyRmdL1NjKqhk3V1CQ.webp" alt="Tint Wizard homepage"></a><br><b><a href="https://ruyhan.com/work/tint-wizard">Tint Wizard</a></b><br>Service and suburb pages with instant quote forms, for a Sydney window tinting business.<br><sub>Laravel, Vue 3 · built with 360 Digital</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://ruyhan.com/work/kizora"><img src="https://ruyhan.com/storage/media/tt7eAKROkQiiZg7k0hQFb4WTXYVZlogeTHM3AQpP.webp" alt="Kizora online store homepage"></a><br><b><a href="https://ruyhan.com/work/kizora">Kizora</a></b><br>A custom online store with its own admin dashboard and cash on delivery checkout.<br><sub>Laravel, Vue 3</sub></td>
-<td width="50%" valign="top"><a href="https://ruyhan.com/work/mould-pro"><img src="https://ruyhan.com/storage/media/oWkQ68moJhBXc57547EuIX49VSlXyhS3FAGbRnMy.webp" alt="Mould Pro homepage"></a><br><b><a href="https://ruyhan.com/work/mould-pro">Mould Pro</a></b><br>Service pages, location pages and online booking for a mould remediation company in Australia.<br><sub>Laravel, Vue 3 · built with 360 Digital</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://ruyhan.com/work/webkooker"><img src="https://ruyhan.com/storage/media/CHGJKjthb9U0EL8tRLfzmb0shcVoH5MClqZDGVCu.webp" alt="Webkooker homepage"></a><br><b><a href="https://ruyhan.com/work/webkooker">Webkooker</a></b><br>A free AI site-audit tool and live project showcase for an Australian web studio.<br><sub>Laravel, React · built with Marketorr</sub></td>
-<td width="50%" valign="top"><a href="https://ruyhan.com/work/rrm-steel"><img src="https://ruyhan.com/storage/media/Qg5yBp70rynv2cuuzYxkyb21o53X23p7yguLjBpm.webp" alt="RRM Steel homepage"></a><br><b><a href="https://ruyhan.com/work/rrm-steel">RRM Steel</a></b><br>A corporate brand site for a Bangladeshi steel manufacturer operating since 1997.<br><sub>Corporate website · built with Marketorr</sub></td>
-</tr>
-</table>
 
 ## Tools I work with
 
