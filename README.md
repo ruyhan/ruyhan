@@ -8,9 +8,20 @@
 <a href="https://ruyhan.com/contact"><img src="assets/btn-quote.svg" height="46" alt="Get a quote"></a>
 <a href="https://ruyhan.com/work"><img src="assets/btn-work.svg" height="46" alt="See all 17 case studies"></a>
 
+## Try something I made
+
+<a href="https://ruyhan.github.io/instant-quote/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/instant-quote-mobile.svg">
+    <img src="assets/instant-quote.svg" width="846" alt="Instant Quote, an open-source quote form for any website. A car whose windows darken as the price changes from $240 to $610.">
+  </picture>
+</a>
+
+Client code stays private, so I built this one in the open. [Play with the demo](https://ruyhan.github.io/instant-quote/) or [read the code](https://github.com/ruyhan/instant-quote).
+
 ## Recent work
 
-Client code stays private, so my repositories do too. The finished sites are live. Tap one to read how it was built.
+Tap a project to read how it was built.
 
 <p>
 <a href="https://ruyhan.com/work/tint-wizard"><img src="assets/work-tint.svg" width="415" alt="Tint Wizard: suburb pages and instant quote forms for a Sydney window tinting business. Laravel, Vue 3, built with 360 Digital."></a>
@@ -20,6 +31,13 @@ Client code stays private, so my repositories do too. The finished sites are liv
 <a href="https://ruyhan.com/work/webkooker"><img src="assets/work-webkooker.svg" width="415" alt="Webkooker: a free AI site-audit tool and live project showcase for an Australian web studio. Laravel, React, built with Marketorr."></a>
 <a href="https://ruyhan.com/work/rrm-steel"><img src="assets/work-rrm.svg" width="415" alt="RRM Steel: a corporate brand site for a Bangladeshi steel manufacturer operating since 1997. Built with Marketorr."></a>
 </p>
+
+## Fast, and measured
+
+<picture>
+    <source media="(max-width: 600px)" srcset="assets/speed-mobile.svg">
+    <img src="assets/speed.svg" width="846" alt="Google PageSpeed Insights, desktop, 25 Dec 2026. Tint Wizard: performance 97, SEO 100, accessibility 93. ruyhan.com: performance 95, SEO 100, accessibility 96. Mould Pro: performance 89, SEO 100, accessibility 93.">
+  </picture>
 
 ## What it costs
 
@@ -38,23 +56,16 @@ You get one fixed quote based on your requirements, in your own currency, before
   <img src="assets/steps.svg" width="846" alt="1. Scoping call: we talk through goals, content and deadline. 2. Fixed quote: written scope and one price in your currency. 3. Build: regular updates and a private preview link. 4. Launch: speed and SEO checks, then we go live.">
 </picture>
 
-## The work in numbers
+## 17 case studies at a glance
 
-<p>
-<a href="https://ruyhan.com/work"><img src="assets/chart-industry.svg" width="415" alt="17 case studies by industry: Automotive 4, Agencies 4, E-commerce 2, Healthcare 2, five other industries 1 each"></a>
-<a href="https://ruyhan.com/work"><img src="assets/chart-country.svg" width="415" alt="17 case studies by client country: Australia 7, Bangladesh 6, India 2, United Kingdom 1, not listed 1"></a>
-<a href="https://ruyhan.com/work"><img src="assets/chart-stack.svg" width="415" alt="17 case studies by main stack: Laravel and Vue 12, WordPress 3, Laravel and React 1, not listed 1"></a>
-<a href="https://www.linkedin.com/in/ruyhan/"><img src="assets/chart-career.svg" width="415" alt="Career by year: Freelance 2019 to 2020, LCBS Dhaka 2020 to 2021, 360 Digital part time 2021 to 2026, SWISH.GLOBAL 2023 to 2025, Marketorr team lead 2025 to now"></a>
-</p>
+<a href="https://ruyhan.com/work">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/numbers-mobile.svg">
+    <img src="assets/numbers.svg" width="846" alt="17 case studies. Industry: Automotive 4, Agencies 4, E-commerce 2, Healthcare 2, five others 1 each. Client country: Australia 7, Bangladesh 6, India 2, United Kingdom 1, not listed 1. Main stack: Laravel and Vue 12, WordPress 3, Laravel and React 1, not listed 1.">
+  </picture>
+</a>
 
-## Tools I work with
-
-| Area | Tools |
-|---|---|
-| **Back end** | PHP, Laravel, WordPress, WooCommerce |
-| **Front end** | JavaScript, Vue, React, HTML, CSS |
-| **Hosting and speed** | DigitalOcean, Cloudways, Cloudflare, PageSpeed Insights |
-| **Search and tracking** | Technical SEO, Search Console, Google Analytics, Tag Manager |
+I work with PHP, Laravel, WordPress, WooCommerce, JavaScript, Vue and React, and set up Search Console, Google Analytics and Tag Manager.
 
 ## Have a project in mind?
 
