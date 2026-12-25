@@ -38,7 +38,7 @@ Most of my repositories are client work, so they stay private. The finished site
 
 ## Tools I work with
 
-| | |
+| Area | Tools |
 |---|---|
 | **Back end** | PHP, Laravel, WordPress, WooCommerce |
 | **Front end** | JavaScript, Vue, React, HTML, CSS |
